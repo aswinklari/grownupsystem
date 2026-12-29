@@ -1,0 +1,222 @@
+/* ==========================================================================
+   Grown Up Systems — Dynamic Commerce Design System
+   Warm editorial neutrals inspired by modern flagship commerce, grounded
+   in Grown Up Systems' deep charcoal + solar copper identity (Since 1998).
+   ========================================================================== */
+
+:root {
+  /* Core Palette — Warm Editorial */
+  --bg-page: #faf8f5;
+  --bg-surface: #ffffff;
+  --bg-well: #f4f1ec;
+  --bg-well-hover: #ece7df;
+  --bg-dark: #181615;
+  --bg-dark-soft: #262220;
+
+  --ink-900: #1c1917;
+  --ink-700: #44403c;
+  --ink-500: #78716c;
+  --ink-400: #a8a29e;
+  --border: #e7e2da;
+  --border-strong: #d6cfc4;
+
+  /* Brand & Division Accents */
+  --brand-accent: #c95a14;
+  --brand-accent-hover: #aa490c;
+  --brand-accent-soft: #fdf0e6;
+
+  --div-energy: #0b516e;
+  --div-energy-soft: #e6f2f6;
+  --div-electricals: #9a4a12;
+  --div-electricals-soft: #faede3;
+  --div-it: #334155;
+  --div-it-soft: #eef2f6;
+
+  --wa-green: #22c55e;
+  --wa-green-hover: #16a34a;
+  --wa-ink: #052e16;
+
+  --ok: #15803d;
+  --ok-soft: #dcfce7;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+  --err: #b91c1c;
+  --err-soft: #fee2e2;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout */
+  --container-max: 1320px;
+  --container-narrow: 920px;
+  --section-pad: clamp(3rem, 5vw, 4.75rem);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(28, 25, 23, 0.05);
+  --shadow-sm: 0 6px 20px -8px rgba(28, 25, 23, 0.09);
+  --shadow-md: 0 14px 36px -12px rgba(28, 25, 23, 0.14);
+  --shadow-lg: 0 28px 60px -18px rgba(28, 25, 23, 0.24);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--ink-700);
+  background-color: var(--bg-page);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.drawer-open,
+body.modal-open,
+body.nav-open {
+  overflow: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--ink-900);
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+a:hover {
+  color: var(--brand-accent);
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-display);
+  color: var(--ink-900);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.16;
+  margin: 0 0 0.55rem;
+}
+
+h1 { font-size: clamp(2rem, 4.2vw, 3.25rem); font-weight: 800; }
+h2 { font-size: clamp(1.55rem, 2.8vw, 2.25rem); }
+h3 { font-size: clamp(1.08rem, 1.5vw, 1.28rem); }
+h4 { font-size: 0.98rem; }
+
+p { margin: 0 0 0.85rem; }
+p:last-child { margin-bottom: 0; }
+ul, ol { margin: 0; padding: 0; }
+button, input, select, textarea { font-family: inherit; font-size: inherit; }
+
+:focus-visible {
+  outline: 2.5px solid var(--brand-accent);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 3vw, 2rem);
+}
+
+.container-narrow {
+  max-width: var(--container-narrow);
+}
+
+.section {
+  padding-block: var(--section-pad);
+}
+
+.section-tight {
+  padding-block: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.section-surface {
+  background: var(--bg-surface);
+  border-block: 1px solid var(--border);
+}
+
+.section-dark {
+  background: var(--bg-dark);
+  color: #e7e2da;
+}
+
+.section-dark h2,
+.section-dark h3,
+.section-dark h4 {
+  color: #ffffff;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  margin-bottom: 0.5rem;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.section-head p {
+  color: var(--ink-500);
+  max-width: 58ch;
+  margin: 0.35rem 0 0;
+}
+
+.section-head-center {
+  text-align: center;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.text-muted { color: var(--ink-500); }
+.text-center { text-align: center; }
+.mb-0 { margin-bottom: 0; }
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mt-4 { margin-top: 2rem; }

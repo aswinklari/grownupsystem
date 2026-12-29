@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grown Up Energy | Luminous Solar Panels, Inverters &amp; Batteries</title>
+  <meta name="description" content="Shop Grown Up Energy — Authorised Luminous Distributor in Kottakkal, Malappuram. Solar panels, grid-tie &amp; hybrid inverters, home UPS, tubular batteries, ACDB/DCDB, meters, and fittings.">
+  <link rel="icon" type="image/png" href="images/logo/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="energy" data-catalog-division="energy">
+
+  <div id="header-placeholder"></div>
+
+  <main>
+    <div class="container">
+      <section class="division-hero">
+        <img src="images/hero/hero-energy.jpg" alt="Grown Up Energy rooftop solar array">
+        <div class="division-hero__content">
+          <span class="hero-slide__kicker">Division 01 · Authorised Luminous Distributor</span>
+          <h1>Grown Up Energy</h1>
+          <p>Solar panels, grid-tie &amp; hybrid inverters, home UPS, tubular batteries, ACDB/DCDB protection boxes, net meters, GI/GP pipes, and mounting fittings — for homes, projects &amp; dealers.</p>
+          <div class="hero-actions">
+            <a href="https://wa.me/919846302700?text=Hello%20Grown%20Up%20Energy%2C%20I%20would%20like%20a%20solar%20%2F%20inverter%20quote." target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Project Quote</a>
+            <a href="https://wa.me/919605567200?text=Hello%20Grown%20Up%20Energy%2C%20dealer%20bulk%20enquiry." target="_blank" rel="noopener" class="btn btn-outline-light"><i class="fas fa-truck"></i> Dealer Desk</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="grid grid-6" id="divisionCategoryStrip"></div>
+      </div>
+    </section>
+
+    <section class="section-tight" id="catalogResultsAnchor">
+      <div class="container catalog-layout">
+        <aside class="filter-panel" aria-label="Filters">
+          <div class="filter-group">
+            <h4>Category</h4>
+            <ul class="filter-list" id="filterCategoryList"></ul>
+          </div>
+          <div class="filter-group">
+            <h4>Brand</h4>
+            <ul class="filter-list" id="filterBrandList"></ul>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm btn-block" id="clearFiltersBtn">Reset Filters</button>
+        </aside>
+
+        <div>
+          <div class="catalog-toolbar">
+            <div class="catalog-toolbar__search">
+              <i class="fas fa-search"></i>
+              <input type="search" id="catalogSearchInput" placeholder="Search solar, Zelio, Optimus, ACDB...">
+            </div>
+            <div class="catalog-toolbar__right">
+              <span id="catalogResultCount" class="text-muted" style="font-size:0.82rem; font-weight:600;"></span>
+              <select id="catalogAvailability" aria-label="Filter availability">
+                <option value="all">All Stock</option>
+                <option value="in-stock">In Stock</option>
+                <option value="on-order">On Order</option>
+              </select>
+              <label style="font-size:0.8rem; display:inline-flex; align-items:center; gap:0.35rem; cursor:pointer;">
+                <input type="checkbox" id="catalogPricedOnly"> Priced only
+              </label>
+              <select id="catalogSort" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="name-asc">Name A–Z</option>
+                <option value="name-desc">Name Z–A</option>
+                <option value="price-asc">Price Low–High</option>
+                <option value="price-desc">Price High–Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-4" id="catalogGrid"><p class="empty-state">Loading Energy catalog...</p></div>
+          <div class="pagination" id="catalogPagination"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/includes.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/catalog-page.js"></script>
+  <script src="js/image-fallback.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

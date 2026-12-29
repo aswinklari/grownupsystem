@@ -1,0 +1,23 @@
+/* ==========================================================================
+   Grown Up Systems — Progressive Scroll Reveals & Micro-Interactions
+   ========================================================================== */
+
+.js-reveal-ready .reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+}
+
+.js-reveal-ready .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .js-reveal-ready .reveal { opacity: 1; transform: none; }
+}

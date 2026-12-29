@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brands | Grown Up Systems</title>
+  <link rel="icon" type="image/png" href="images/logo/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="brands">
+
+  <div id="header-placeholder"></div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Trusted Partners</span>
+        <h1>Brands We Represent &amp; Stock</h1>
+        <div class="grid grid-3 mt-4" id="brandsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/includes.js"></script>
+  <script src="js/store.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      const el = document.getElementById('brandsGrid');
+      const catalog = await window.GUS.loadCatalog();
+      const map = new Map();
+      catalog.products.forEach((p) => {
+        if (p.brand.includes('/')) return;
+        const cur = map.get(p.brand) || { count: 0, div: p.division };
+        cur.count++;
+        map.set(p.brand, cur);
+      });
+      el.innerHTML = Array.from(map.entries())
+        .sort((a, b) => b[1].count - a[1].count)
+        .slice(0, 24)
+        .map(([brand, info]) => `
+          <a href="${info.div}.html?brand=${encodeURIComponent(brand)}" class="panel-card" style="display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <h3 style="margin:0;">${window.GUS.escapeHtml(brand)}</h3>
+              <span class="text-muted" style="font-size:0.8rem; text-transform:capitalize;">${info.div}</span>
+            </div>
+            <span class="badge ${window.GUS.divBadgeClass(info.div)}">${info.count} items</span>
+          </a>
+        `).join('');
+    });
+  </script>
+  <script src="js/image-fallback.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Grown Up Systems — Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .grid-5, .grid-6 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .header-search { width: 170px; }
+  .catalog-layout { grid-template-columns: 220px 1fr; gap: 1.5rem; }
+}
+
+@media (max-width: 960px) {
+  .grid-4, .gallery-grid, .trust-grid, .admin-stats, .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pdp-grid, .cart-layout, .modal-card { grid-template-columns: 1fr; }
+  .catalog-layout { grid-template-columns: 1fr; }
+  .filter-panel { position: static; }
+  .filter-list { flex-direction: row; flex-wrap: wrap; max-height: none; }
+  .filter-list button { width: auto; border: 1px solid var(--border); border-radius: var(--radius-pill); }
+  .floating-div-bar { border-radius: var(--radius-lg); padding: 0.85rem 1rem; margin-top: 0.75rem; }
+  .header-search { display: none; }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle { display: flex; }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem;
+    gap: 0.25rem;
+  }
+
+  .main-nav.is-open { display: flex; }
+  .nav-link { padding: 0.7rem 0.9rem; border-radius: var(--radius-sm); }
+
+  .grid-2, .grid-5, .grid-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-carousel { min-height: 440px; }
+  .hero-arrow { display: none; }
+  .announcement-links { display: none; }
+  .announcement-inner { justify-content: center; text-align: center; }
+
+  .product-card__quickbar { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 520px) {
+  .grid-3, .grid-4, .gallery-grid, .trust-grid, .admin-stats, .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+  .grid-2 { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .trust-grid { grid-template-columns: 1fr; }
+  .hero-actions .btn { width: 100%; }
+  .header-icon-btn .label-text { display: none; }
+  .brand-mark img { height: 34px; }
+}
