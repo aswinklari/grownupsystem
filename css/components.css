@@ -130,9 +130,11 @@
 .badge-electricals { background: var(--div-electricals-soft); color: var(--div-electricals); }
 .badge-it { background: var(--div-it-soft); color: var(--div-it); }
 .badge-ok { background: var(--ok-soft); color: var(--ok); }
+.badge-out { background: var(--err-soft); color: var(--err); }
 .badge-order { background: var(--warn-soft); color: var(--warn); }
 .badge-sale { background: var(--brand-accent); color: #ffffff; }
 .badge-dark { background: var(--ink-900); color: #ffffff; }
+.price-tax { font-size: 0.68rem; font-weight: 600; color: var(--ink-500); margin-top: 2px; }
 
 /* Grids */
 .grid { display: grid; gap: 1.25rem; }
