@@ -1,0 +1,1537 @@
+{
+  "summary": {
+    "source": "StkSum.xlsx (deduplicated & classified \u2014 cost rates excluded)",
+    "rawRows": 2567,
+    "uniqueProducts": 1870,
+    "duplicatesIgnored": 63,
+    "noiseFiltered": 634,
+    "currency": "INR"
+  },
+  "duplicatesSample": [
+    {
+      "raw": "001 EPSON INK BOTTIL BLACK",
+      "kept": "001 Epson Ink Black",
+      "division": "it"
+    },
+    {
+      "raw": "008 EPSON INK BOTTIL BLACK 32151190",
+      "kept": "008 Epson Ink Bottle Black",
+      "division": "it"
+    },
+    {
+      "raw": "057 EPSON INK BOTTILE L8050/18050-CYAN 32151990",
+      "kept": "057 Epson Ink Bottle L8050/18050-CYAN",
+      "division": "it"
+    },
+    {
+      "raw": "057 EPSON INK BOTTLE L8050/18050-MAGENTA 32151990",
+      "kept": "057 Epson Ink Bottle L8050/18050-MAGENTA",
+      "division": "it"
+    },
+    {
+      "raw": "2FT CEILING MOUNT -83025000",
+      "kept": "2FT Ceiling Mount",
+      "division": "it"
+    },
+    {
+      "raw": "2X30 PAPER ROLL 56GSM 30 MTR-48119099",
+      "kept": "2X30 Paper Roll 56GSM 30 MTR",
+      "division": "it"
+    },
+    {
+      "raw": "40X35 BARCODE STICKER 48219010",
+      "kept": "40X35 Barcode Sticker",
+      "division": "it"
+    },
+    {
+      "raw": "4 SQ MM DC CABLE BLACK POLYCAB 85446090",
+      "kept": "4 SQ MM DC Cable Black Polycab",
+      "division": "energy"
+    },
+    {
+      "raw": "71 CANON INK BOTTLE CYAN 32151190",
+      "kept": "71 Canon Ink Bottle Cyan",
+      "division": "it"
+    },
+    {
+      "raw": "71 CANON INK BOTTLE CYAN 32151990",
+      "kept": "71 Canon Ink Bottle Cyan",
+      "division": "it"
+    },
+    {
+      "raw": "71 CANON INK BOTTLE YELLOW 32151190",
+      "kept": "71 Canon Ink Bottle Yellow",
+      "division": "it"
+    },
+    {
+      "raw": "71 CANON INK BOTTLE YELLOW 32151990",
+      "kept": "71 Canon Ink Bottle Yellow",
+      "division": "it"
+    },
+    {
+      "raw": "790 CANON INK BOTTIL BLACK-32151990",
+      "kept": "790 Canon Ink Bottle Black",
+      "division": "it"
+    },
+    {
+      "raw": "790 CANON INK BOTTIL YELLOW-3215199",
+      "kept": "790 Canon Ink Bottle Yellow",
+      "division": "it"
+    },
+    {
+      "raw": "790 CANON INK BOTTIL YELLOW-32151990",
+      "kept": "790 Canon Ink Bottle Yellow",
+      "division": "it"
+    },
+    {
+      "raw": "ACDB 1-5KW L&T /FINDER\\   85371000",
+      "kept": "ACDB 1-5KW L&t /finder\\",
+      "division": "energy"
+    },
+    {
+      "raw": "Bajaj Shield Series Immorto 6L 151066",
+      "kept": "Bajaj Shield Series Immorto 6L 150942",
+      "division": "electricals"
+    },
+    {
+      "raw": "BAVA 60x40 Gi Square Pipe 2mm 73061919",
+      "kept": "60*40 GI Square Pipe 2MM",
+      "division": "energy"
+    },
+    {
+      "raw": "BTD60 BROTHER INK BOTTLE BLACK",
+      "kept": "BTD60 Brother Black Ink Bottle",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-311110",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-82073000",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE -8471500",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-8507200",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-85076000",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-996500",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE  996511",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE -996532",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE 996601",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-99671200",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-996713",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-996719",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-996729",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-996749",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-996793",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRIAGE CHARGE-996812",
+      "kept": "Carriage Charge",
+      "division": "it"
+    },
+    {
+      "raw": "CARRY CASE LENOVO 42029900",
+      "kept": "Carry Case Lenovo",
+      "division": "it"
+    },
+    {
+      "raw": "Classico Pro 1200mm Marathon Blue CF 281003",
+      "kept": "Classico PRO 1200mm Marathon Blue Ceiling Fan",
+      "division": "electricals"
+    },
+    {
+      "raw": "CMOS BATTERY-85446030",
+      "kept": "Cmos Battery",
+      "division": "it"
+    },
+    {
+      "raw": "EARTHING COMPOUND 5KG(VT)",
+      "kept": "Earthing Compound 5KG",
+      "division": "energy"
+    },
+    {
+      "raw": "Edge HS 600 mm Bianco CF-ISI",
+      "kept": "Edge HS 600 MM Bianco Ceiling Fan",
+      "division": "electricals"
+    },
+    {
+      "raw": "END CLAMP 30MM 76041020 (TR)",
+      "kept": "END Clamp 30MM",
+      "division": "energy"
+    },
+    {
+      "raw": "END CLAMP 30MM (VT)",
+      "kept": "END Clamp 30MM",
+      "division": "energy"
+    },
+    {
+      "raw": "END CLAMP 35 MM (TR)",
+      "kept": "END Clamp 35 MM",
+      "division": "energy"
+    },
+    {
+      "raw": "Energos 28 1200mm Red Walnut CF",
+      "kept": "Energos 28 1200MM Red Walnut",
+      "division": "electricals"
+    },
+    {
+      "raw": "Esteem 400mm Icy Blue & White Pedestal 251318",
+      "kept": "Esteem 400mm Icy Blue & White Pedestal",
+      "division": "electricals"
+    },
+    {
+      "raw": "EXCEL EARTHING COMPOUND 8KG",
+      "kept": "Earthing Compound 8KG Excel",
+      "division": "energy"
+    },
+    {
+      "raw": "IVORA HB HW LED LAMP 30W CDL B22-830444",
+      "kept": "Ivora HB - HW LED Lamp 30W CDL B22",
+      "division": "electricals"
+    },
+    {
+      "raw": "IVORA PLUS HB LED LAMB 20W CDL B22 831038",
+      "kept": "Ivora Plus HB LED Lamp 20W CDL B22",
+      "division": "electricals"
+    },
+    {
+      "raw": "LA CABLE HOLEDAR",
+      "kept": "LA Cable Holder",
+      "division": "energy"
+    },
+    {
+      "raw": "LA HOLDER (PS)",
+      "kept": "LA Holder",
+      "division": "energy"
+    },
+    {
+      "raw": "LAPTOP BAG DELL 42029900",
+      "kept": "Dell Laptop Bag",
+      "division": "it"
+    },
+    {
+      "raw": "LEDZ INVERTER LAMP 12W CDL B22 830473",
+      "kept": "Ledz Inverter Lamp 12W CDL B22",
+      "division": "electricals"
+    },
+    {
+      "raw": "Maxima 6EE 600mm Brown CF 281053",
+      "kept": "Maxima 6EE 600mm Brown 250275EE",
+      "division": "electricals"
+    },
+    {
+      "raw": "MID CLAMP 30MM",
+      "kept": "30 MM MID Clamp",
+      "division": "energy"
+    },
+    {
+      "raw": "MID CLAMP 30MM 76041020  (TR)",
+      "kept": "30 MM MID Clamp",
+      "division": "energy"
+    },
+    {
+      "raw": "MID CLAMP 30MM(VT)",
+      "kept": "30 MM MID Clamp",
+      "division": "energy"
+    },
+    {
+      "raw": "MID CLAMP 30 MM (VT) 76042100",
+      "kept": "30 MM MID Clamp",
+      "division": "energy"
+    },
+    {
+      "raw": "MID CLAMP 35 MM",
+      "kept": "35MM MID Clamp",
+      "division": "energy"
+    },
+    {
+      "raw": "MID CLAMP 35 MM (TR)",
+      "kept": "35MM MID Clamp",
+      "division": "energy"
+    },
+    {
+      "raw": "NEO SPECTRUM 400MM GREY+WALL FAN 252173",
+      "kept": "NEO Spectrum 400MM Grey+wall Fan 252171",
+      "division": "electricals"
+    },
+    {
+      "raw": "OTG 60 RCSS LUXE 510085",
+      "kept": "OTG 60 Rcss Luxe-510053",
+      "division": "electricals"
+    },
+    {
+      "raw": "VOL Copper 10Swg(74gram/mtr)# 74082990",
+      "kept": "Copper 10SWG (74GRAM/Mtr)",
+      "division": "energy"
+    },
+    {
+      "raw": "WIN 11 PRO 64 BIT 85238020",
+      "kept": "WIN 11 PRO 64 Bit",
+      "division": "it"
+    }
+  ],
+  "noiseSample": [
+    {
+      "raw": "Carriage Charge 28%",
+      "reason": "Non-product / charge entry"
+    },
+    {
+      "raw": "Carriage Charge",
+      "reason": "Non-product / charge entry"
+    },
+    {
+      "raw": "0.35MM AXTRA GREY 12 FT (JSW COLOURON +) RENY",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "12V 2A",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "15/12/2026T TO 14/12/2027",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "300*4.8 NYLON CABLE TIE BLACK",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "38B20R35AH-PLUS24+20",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "3 INCH PAPER ROLL80X40 MM",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "5 STAR LLOYD AC",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "6 MM WIRE SLEEV (LY)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "A/C BOOKS",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "AD515",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "AD81F",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ADH-CHAPTERS FILE NO 200 L-48201010",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "ADH-DOMS INXTRA BALL PEN -96081019",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "Advertisement Charges",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "Air Travel and\nrelated charges",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "AKITDA MEMBERSHIP",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "ALLIANCE BROAD BAND",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "AMCOS EPOXY WHITE (GLOSSY )1L",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ANCHOR BOLT 8MM FERY",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ARTLINE 107R MARKER",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "BALAJI BHP 2T FINANCE",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "BANK DEPOSIT SERVICE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "BAVA 20 MM WIRING PIPE, POLYCAB, ISI (LMS) IVORY 391723",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "BAVA 20 MM WIRING PIPE, POLYCAB, ISI (MMS) BLACK 853810",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "BAVA BEND, CAWIN, 20MM BLACK ISI 391723",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "BBP SERVICE CHARGE-998729",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "BENZ EPOXY 1 LTR BLACK 32091090",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "BENZ HOLDER FOR PVC INSULATED CABLE (LIGHTNING CABLE) 76011040",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "BENZ MS CUTTINGS (SQ-PLATE) 72081000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "BENZ NC TINNER D13 1/2 LITER 38140010",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "BLIND RIVET 4.8X10.3MM-AI",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "BOOP TAP 48MM 90 MTR-391990-18%",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "BOX FILE HALF CHAPTERS 10X30",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "BROAD BAND ALLIENCE",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "BROZO EPOXY 1LTR BLACK",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE END TERMINAL E4009 SINGLE (TR)C E",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE END TERMINAL TE4009 (TR) C E",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE HOLDER 50MM  (MS)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE TIE (S.S) :- 4.6*300 MM",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE TRAY 45*45 (BK)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE TRAY 45X45",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE TRAY 45X45(T)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE TRAY 60*60",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE TRAY 60*60(T)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CABLE TRAY 60*60 (TR)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CAMLIN PERMANANT MARKER",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "CANVAS BAG",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CARRIGE CHARGE 996519",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CARTER PRO55-CABIN-6700 CYAN",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CARTER PRO 55-CABIN-6700 LUXURY BEIGE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CCB 8MM FERRY",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CEAT TYRE",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "CELLO PERMALINE CD MARKER",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "CENTRAL JOINT SQ EURO GUARD 6\" WHITE RENY",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CEP SCHEME BROTHER",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "CEP SCHEME CANON INK JET",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "CEP SCHEME CANON LASER",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "CEP SCHEME RELICEL",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "CHERRY LOADING CHARGES N 842820",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "CIS FLAT CABLE T300 LT2411001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CIS FLAT CABLE T310/T510 LT3448001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CIS UNIT T310/T510 D00DGG001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CLEANING KIT-CK601W",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CLEANING KIT EXPERT",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CLEANING KIT LAPCARE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CLEANING KIT NANO",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CLOCK SPRING",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COLLECTION BOOKS",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMB0-SCC 1210E-LPTT12200H4-615W2",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO-ADM002-150AH2N-395W1N",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO-NXG1450-LPTT165H-170W",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO-NXG1KVPRO-LPTT200H-550W",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO NXG PRO1KVA/24V-LPTT12150H2-55OW1",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO-NXG PRO 1 KVA-LPTT12150H-55OW",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO SCC1210-1-LPTT12200 H2-615W-1",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO SCC1210-4-LPTT12200 H8-615W-4",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO-SCC1210-LPTT12150H2-590W 85414300",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO SCC1210-LPTT12200 H2-585W",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO-SCC12201-LPTT200L2-550W1",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBO-SCC1220-LPTT12150H2-550WBI",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBP-SCC1210-1LPTT12150H2 615W-1",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COMBP-SCC1210e-5LPTT12150H10 615W-5",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CONSOL CABLE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "COOPER BOND ROD EXCEL",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CPU 13 3RDGEN 1YR",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CPU FAN AMD",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CPU FAN FOR 13 INT",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "Credit granting\nservices including\nstand by\ncommitment",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CSS FLAT CABLE-L5600-D000KY001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CUP HOLDER BP2100",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CUP HOLDER BP2100 39033000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CURRENCY COUNTING MACHINE CCM AJ-6700",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CUTTING WHEEL 4\" PAKKA",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CUTTING WHEEL BULLET 4",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CUT WHEEL BULLET 4",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "CX8 2B Cooktop",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "DEPOSIT SERVICE BANK EXPENSES",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "DG-GR1310 GEPOS ONU",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "Discount 5% for Solar Inverter",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "DISCOUNT ALLOWED & RECEIVED 18%",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "DISCOUNT FROM LUMINOUS 18%",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "DISCOUNT RECEIVED",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "Discount Received From Luminos",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "DISCOUNT RECEIVED GST BROTHER",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "DISCOUNT RECEIVED GST BROTHER 18%",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "Discount Recived Luminous 5%",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "DISCOUNT SALES",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "DIWALI BS",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "DL COOLI   995441",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "DL TRANSPORTATION CHARGE   996799",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "DOMS EVERYDAY PEN BOX 20PS",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "DOST BOX",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "DP480 PUNCH (2 HOLE)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "DRIVE GEAR CASE ASSY T310/T510 D00B0Y001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "DUAL CORE G6405-",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "Duetto 400mm Black & Maroon Ped Cum Table",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EARTH BENCH TERMINAL STRIP 6 POLE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EARTH CHAMBER 18*18 SQUARE YZZA(VT)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EARTH CHAMBER (LG)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EARTH CHAMBER MAGMA  PIT HD -SQUARE  (LY)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EARTH CHAMBER PIT PVC-SQUARE  (LY)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EARTH COMPOUND 8KG (VT)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EARTH ROAD 3 FEET (VK)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EARTH ROAD 4 FEET (LY)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EARTH ROAD 4 FEET ( VK)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EB-E01 REMOTE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ECOWATT1050",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ECOWATT850",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ECOWATTRAPID1250",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ECOWATTRAPID1650",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EDC ONE TIME SETUP FEES",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EMERSON 600 VA",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ENCODER DISK T300/T310 LP1471001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ENCODER STRIP T300 LX6678001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ENCODER STRIP T310/T510 LET6560001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ENCODER STRIP T4000 D002EN001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "END CLAM 35 MM",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ENVELOPES",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EPOXY PEXA D/GREY 1LTR",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EPOXY PEXAD/ GREY 500ML",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EPOXY PRIMER BLCAK 1 LTR",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EPSON CONSUMABLES ECC SCHEME",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "E-SAVER LX 36/40W ELECTRONIC-040181",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ESCAN ISS V.22 CYBERSECURITY SOHO EDITION",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ESIGHN",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EVOLIS  ADHESIVE CLEANING CARD ACL003",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EVOLIS  PREMIUM PVC CARD",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EVOLIS /ZEBRA PREMIUM PVC CARD",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EVO S 1050/12V",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EVO-S 1250",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EVO S 1550/12V",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EVO S 2300/24V",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EVO-S 750/12V",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EXHIBITION/EVENTS/TRADE SHOWS",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "EXT PRIMERSTYLE PERFECT MDM",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "*Fare charges\n(including applicable flight taxes collected on behalf of airline & other ancillary\ncharges)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "Fee Quick 8m+4mn Internet 1 Year 998422",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "FINOLEX UG ALUMINIUM(4*16)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FINOLEX UG ALUMINIUM(4*25MM)",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FIRE BOLTT BSW058 HERCULES BLACK",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FKB102",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FLASH BEND 4",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FLEXIBLE ALUMINIUM DOWNCONDUCTORS 50MM",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "Flexible Hose Pipe",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FORMJET HEAD KIT",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FORWARDING CHARGE 996713",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FRIEGHT 996511",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FRP WALK WAY-W-310MM&L-3660MM",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "FUELEXPENSE:KL65K8101",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "FUEL EXPENSES:KL10W6679",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "FUEL EXPENSES:KL53L1866",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "FUEL EXPENSES:KL55AB1469",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "FUEL EXPENSES:KL55E3305",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "FUEL EXPENSES:KL65H2348",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "FUEL EXPENSES:KL65J7075",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "FX2175[S015584]",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GARMENT STEAMER NOSTOCK",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GEAR HOLDER SUB ASSY T310/T510 LEU016001",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GEAR SET",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GI 40MM ROUND 14 1/2KG 1L",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GIFT 12% 997134 VEHICLE",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "GI TATA 60X40 1.6MM 1L",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GI TATA 60X40 1.6MM 2L",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GR WHEEL BULLET SS4",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GT 53 BLK",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS ANCHOR BOLT 73181900",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS BRUSH ROLLER 2\" 96034020",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS BUSH 2.5*1.5 39174000",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS CORROSILED SELF SCREW 1\" 73181500",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS Corrosiled Self Screw 1\u2019\u2019 73181500",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS CT 4\" (RADIANT/BULLET) 72141090",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS CUTTING STONE 68042220",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS  CUTTING WHEEL 68042210",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS  CUTTING WHEE L GREEN 68042210",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS Cutt Off Wheel 1mm 846150",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS CUT WHEEL MOLTEX RED  4`` 680422",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS EMMVEE 620WP NON DCR PANELS 85414300",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS END CAP 1 1/2 X 1 1/2 39259010",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS END CAP 2 1/2X 1 1/  239259010",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS EPOXY PRIMER 1LTR 32089011",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS EPOXY THINNER 1L 32089011",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS EPOXY THINNER 1 Lr 38140010",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS FORWADING CHARGE  (GST) 996713",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS FORWARDING CHARGE 996713",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS GI 40 MM  ROUND 14 1/2KG 1L 73061919",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS GI ROUND PIPE 50MM 730630",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS GP 2X1 16 73061019",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS HANDLING CHARGE 996719",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "GUS HAND RAIL FITTINGS 73181400",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS HOLE PATTA MS 5*2 730890",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS HOLE PLATE 72082510",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS LABOUR",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "GUS LOADING CHARGE 996511",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "GUS LOADING CHARGE 996719",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "GUSLOADING CHARGE 996729",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS LOADING CHARGE ON SALE 996799",
+      "reason": "Non-product / accounting entry"
+    },
+    {
+      "raw": "GUS LUXOL QD 1K EPOXY PRIMER DA GREY-1 L BGR 32089090",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS MEGA 12 (2.50MM)  83111000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS METEL 72141090",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS M SAND 72141090",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS MS DISK PLATE HALF ROUND   73089090",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS MS PLATE 72082510",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS MS WIRE 721710",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS NC THINNER Q7 1 LTR 38140010",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS PERFECT SDS TRUSS HEAD 25*8 731814",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS PVC BUSH 39174000",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS PVC CAP 40*40 39172390",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS PVC CAP 50*50 39172390",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS PVC CAP 60*40 39172390",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS PVC END CAP 1.5*1.5 39259090",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS PVC END CAP 2.5*1.5 39259090",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS ROLLER 3 IN 1 96031000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS ROLLER BRUSH 2\"  96034020",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS ROLLER BRUSH 2\" COMBO 96034020",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS Roller Brush 4'' SET 96034020",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS ROLLER SLEEV 2''   96039000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS ROLLER SLEEV 4\" 960340",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS ROLLER SLEEV 4'' 96034020",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS ROLLER SLEEVE 2\" 12092200",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS ROLLER SLEEVE 2\" 96039000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS SAW BLADE BOSCH 4\" 82023900",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS SELF DRILLING SCREW 1'' COROSHIELD 73181500",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS SELF SCREW 73181400",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS SELFSCREW CORRO14X45 73181500",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS SELF SCREW CORROSHIELD/LUTOS 1\" 72141090",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS SLEEV 96034020",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS SLEEVE 960340",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS SLEVE 2\" 96031000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS SQR PLATE HOLE 4*4 10NOS 72091630",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS SQUARE PLATES 72171010",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS TATA GI 2.5*1.5 73066100",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS THINNER 110P 1LTR 38140010",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS THINNER 38140010",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS THINNER  P13 1L 38140010",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS ULTRA TECH CEMENT 25232930",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS WELDING RAD 12G 83111000",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "GUS WELDINGRAD MEGA 12(50) 83111000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "GUS WELDINGRAD MEGA 12 83111000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "H310 EVM MOTHER BOARD",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "H410MHGIGABYTE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "H61DAICHI",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "H61POWERX",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "H81 POWERX",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HAIER AC",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HARDWARE SCREW KIT",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HD 3 MTR",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HEAD CABLE FOR CSX 450-MH100019-C",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HEAD CABLE L220/M200",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HOLDER FOR PVC INSULATED CABLE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HOLDER PVC",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HOLE PATTA MS 4*2",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HONEYWELL MOXIE V1100 TRULY WIRELESS EARBUDS WHITE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HQ1070+DX HEAD",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "Hurricane 450mm Black & Chrome Pedestal",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "Hurricane 450mm Black & Chrome Wall 252057",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HuryBlaze 450 mm Black&Chrome Pedestal 252145",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "Hury Blaze 450mm Black & Chrome Wall 252146",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "HX15 CUTTER KNIFE",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ICON1100",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ICON 1600",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "Icon Essentials IC -1600 W.-820015",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "IL1830FP150AH  C20 15+15*",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ILST10036-80AH-*24+12*-C20",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ILST8036-60AH-C20 24+12*",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ILYA 2.50*350MM WELDING ROD N 831130",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "ILYA 25mm Bend Ivory 39174000",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "ILYA 25mm Elbow Ivory 39174000",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "ILYA 25mm Isi Pipe Ivory Anchor Lms 39172310",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ILYA 32X6 Ss Screw 731829",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "ILYA 5mm Wall Plug 1\u2019\u2019 39251000",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "ILYA BRUSH ROLLER 2\"N 960340",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "ILYA BUSH N 39174000",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "ILYA COPPER SWG 74081110",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ILYA CUTTING WHEEL 680422",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "ILYA Earth Bench 4 Pole, Excel, Ss Terminal Strip 85389000",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ILYA EMMVEE 620 WP NON DCR PANELS 85414300",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ILYA EUROXY-500ML N 320890",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ILYA Sleeve 6mm 39172390",
+      "reason": "Unrecognized / internal spare code"
+    },
+    {
+      "raw": "ILYA THINNER 500ML N 381400",
+      "reason": "Internal site hardware consumable"
+    },
+    {
+      "raw": "IMAGEKING SP300 OLD",
+      "reason": "Unrecognized / internal spare code"
+    }
+  ]
+}

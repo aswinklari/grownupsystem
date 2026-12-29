@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Grown Up Systems</title>
+  <link rel="icon" type="image/png" href="images/logo/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="gallery">
+
+  <div id="header-placeholder"></div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Kottakkal Facility</span>
+        <h1>Showroom &amp; Stock Gallery</h1>
+        <div class="gallery-grid mt-4" id="galleryPageGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/includes.js"></script>
+  <script src="js/store.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      const el = document.getElementById('galleryPageGrid');
+      const items = await (await fetch('data/gallery.json')).json();
+      el.innerHTML = items.map((i) => `
+        <div class="gallery-tile">
+          <img src="${window.GUS.escapeHtml(i.image)}" alt="${window.GUS.escapeHtml(i.title)}" loading="lazy">
+          <div class="gallery-tile__cap">${window.GUS.escapeHtml(i.title)}</div>
+        </div>
+      `).join('');
+    });
+  </script>
+  <script src="js/image-fallback.js"></script>
+</body>
+</html>

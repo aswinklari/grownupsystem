@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Grown Up Systems — Kottakkal, Malappuram</title>
+  <link rel="icon" type="image/png" href="images/logo/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="contact">
+
+  <div id="header-placeholder"></div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Fast WhatsApp Response</span>
+        <h1>Contact Grown Up Systems</h1>
+        <div class="grid grid-2 mt-4">
+          <div class="panel-card" style="display:flex; flex-direction:column; gap:1rem;">
+            <h2>Showroom &amp; Desk Details</h2>
+            <p><strong>Address:</strong><br>Smart Trade City, Behind Bus Stand, Parappur Bypass Road, Kottakkal, Malappuram, Kerala 676503</p>
+            <p><strong>Hours:</strong><br>Monday – Saturday: 9:00 AM – 7:00 PM (Sunday Closed)</p>
+            <p><strong>Direct Numbers:</strong><br>
+              <a href="tel:+919846302700">+91 98463 02700</a> (Customer &amp; Project Quotes)<br>
+              <a href="tel:+919605567200">+91 96055 67200</a> (Dealer &amp; Bulk Enquiries)
+            </p>
+            <p><strong>Coverage:</strong><br>Installation &amp; service across Malappuram district; orders accepted from all of Kerala.</p>
+            <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+              <a href="https://wa.me/919846302700" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Customer WhatsApp</a>
+              <a href="https://maps.app.goo.gl/MQYWuduFR8rWYaom9" target="_blank" rel="noopener" class="btn btn-dark"><i class="fas fa-directions"></i> Google Maps</a>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h2>Quick WhatsApp Enquiry</h2>
+            <form id="quickContactForm" style="display:flex; flex-direction:column; gap:0.85rem; margin-top:0.75rem;">
+              <div class="field"><label for="cName">Name</label><input id="cName" required placeholder="Your name"></div>
+              <div class="field">
+                <label for="cDiv">Division</label>
+                <select id="cDiv">
+                  <option value="Grown Up Energy (Solar / Inverter / Battery)">Grown Up Energy — Solar / Inverter / Battery</option>
+                  <option value="Grown Up Energy (Dealer / Bulk)">Grown Up Energy — Dealer / Bulk Stock</option>
+                  <option value="Grown Up Electricals (Bajaj Showroom)">Grown Up Electricals — Bajaj Showroom</option>
+                  <option value="Grown Up IT (Printers / Ink / POS)">Grown Up IT — Printers / Ink / POS</option>
+                </select>
+              </div>
+              <div class="field"><label for="cMsg">What do you need?</label><textarea id="cMsg" rows="4" required placeholder="Share product name, quantity, or requirement..."></textarea></div>
+              <button type="submit" class="btn btn-whatsapp btn-block btn-lg"><i class="fab fa-whatsapp"></i> Send on WhatsApp</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/includes.js"></script>
+  <script src="js/store.js"></script>
+  <script>
+    document.getElementById('quickContactForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('cName').value.trim();
+      const div = document.getElementById('cDiv').value;
+      const msg = document.getElementById('cMsg').value.trim();
+      const num = div.includes('Dealer') ? window.GUS.WA_DEALER : window.GUS.WA_CUSTOMER;
+      const text = `Hello Grown Up Systems,\nDivision: ${div}\nName: ${name}\nMessage: ${msg}`;
+      window.open(`https://wa.me/${num}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    });
+  </script>
+  <script src="js/image-fallback.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grown Up IT | Printers, Ink, Toners, POS Billing &amp; Accessories</title>
+  <meta name="description" content="Shop Grown Up IT in Kottakkal — HP, Brother, Canon &amp; Epson printers, ink bottles, toners, billing machines, thermal rolls, SSD/RAM, cables, networking &amp; accessories.">
+  <link rel="icon" type="image/png" href="images/logo/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="it" data-catalog-division="it">
+
+  <div id="header-placeholder"></div>
+
+  <main>
+    <div class="container">
+      <section class="division-hero">
+        <img src="images/hero/hero-it.jpg" alt="Grown Up IT printers, POS billing terminal and accessories">
+        <div class="division-hero__content">
+          <span class="hero-slide__kicker">Division 03 · In-Store Printers, Ink &amp; POS Billing</span>
+          <h1>Grown Up IT</h1>
+          <p>HP, Brother, Canon &amp; Epson printers, genuine ink bottles, toners, spares, POS billing machines, storage, networking &amp; cables. Laptops and desktops are arranged fresh on customer order.</p>
+          <div class="hero-actions">
+            <a href="https://wa.me/919846302700?text=Hello%20Grown%20Up%20IT%2C%20I%20would%20like%20to%20check%20stock." target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Confirm Stock</a>
+            <a href="products.html?division=it&amp;category=computers-monitors" class="btn btn-outline-light">On-Order Systems</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="callout callout-warn mt-2">
+        <i class="fas fa-info-circle"></i>
+        <span><strong>Note:</strong> Printers, ink, toners, POS rolls, cables, RAM &amp; accessories are stocked in-store. <strong>Laptops &amp; desktops are not kept on display</strong> — they are arranged fresh on customer order.</span>
+      </div>
+    </div>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="grid grid-5" id="divisionCategoryStrip"></div>
+      </div>
+    </section>
+
+    <section class="section-tight" id="catalogResultsAnchor">
+      <div class="container catalog-layout">
+        <aside class="filter-panel" aria-label="Filters">
+          <div class="filter-group">
+            <h4>Category</h4>
+            <ul class="filter-list" id="filterCategoryList"></ul>
+          </div>
+          <div class="filter-group">
+            <h4>Brand</h4>
+            <ul class="filter-list" id="filterBrandList"></ul>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm btn-block" id="clearFiltersBtn">Reset Filters</button>
+        </aside>
+
+        <div>
+          <div class="catalog-toolbar">
+            <div class="catalog-toolbar__search">
+              <i class="fas fa-search"></i>
+              <input type="search" id="catalogSearchInput" placeholder="Search Epson 003, Canon 790, toner, SSD...">
+            </div>
+            <div class="catalog-toolbar__right">
+              <span id="catalogResultCount" class="text-muted" style="font-size:0.82rem; font-weight:600;"></span>
+              <select id="catalogAvailability" aria-label="Filter availability">
+                <option value="all">All Stock</option>
+                <option value="in-stock">In Stock</option>
+                <option value="on-order">On Order</option>
+              </select>
+              <label style="font-size:0.8rem; display:inline-flex; align-items:center; gap:0.35rem; cursor:pointer;">
+                <input type="checkbox" id="catalogPricedOnly"> Priced only
+              </label>
+              <select id="catalogSort" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="name-asc">Name A–Z</option>
+                <option value="name-desc">Name Z–A</option>
+                <option value="price-asc">Price Low–High</option>
+                <option value="price-desc">Price High–Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-4" id="catalogGrid"><p class="empty-state">Loading IT catalog...</p></div>
+          <div class="pagination" id="catalogPagination"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/includes.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/catalog-page.js"></script>
+  <script src="js/image-fallback.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
